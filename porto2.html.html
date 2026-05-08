@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kayla Portfolio</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad0c4, #a1c4fd, #c2e9fb);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 25px;
+      padding: 30px;
+      margin: 20px 0;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      transition: 0.4s;
+      animation: fadeUp 1s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.02);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .profile {
+      text-align: center;
+    }
+
+    .profile img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid white;
+      margin-bottom: 15px;
+    }
+
+    .profile h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 34px;
+      color: #ff6f91;
+    }
+
+    .profile p {
+      color: #555;
+    }
+
+    h2 {
+      color: #6a5acd;
+      margin-bottom: 10px;
+    }
+
+    .hobi span {
+      display: inline-block;
+      background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+      padding: 8px 15px;
+      border-radius: 20px;
+      margin: 5px;
+      font-size: 14px;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .motivasi {
+      color: #444;
+      font-style: italic;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      color: #333;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Profile -->
+    <div class="card profile">
+      <img src="c:\Users\Jubaedah\Downloads\kay.jpg" alt="profile">
+      <h1>Kayla Khansa Kamila</h1>
+      <p>Kelas X PPLG 2</p>
+    </div>
+
+    <!-- About -->
+    <div class="card">
+      <h2>Tentang Saya</h2>
+      <p>Saya adalah siswi yang memiliki semangat belajar tinggi dalam dunia teknologi. Saya tertarik pada coding, desain, dan ingin terus berkembang menjadi lebih baik setiap harinya.</p>
+    </div>
+
+    <!-- Hobby -->
+    <div class="card">
+      <h2>Hobi</h2>
+      <div class="hobi">
+        <span>⛰️ Naik Gunung</span>
+      </div>
+    </div>
+
+    <!-- Motivasi -->
+    <div class="card">
+      <h2>Motivasi</h2>
+      <p class="motivasi">"Tidak harus hebat untuk memulai, tapi harus memulai untuk menjadi hebat."</p>
+    </div>
+
+    <footer>
+      © 2026 Kayla Khansa Kamila
+    </footer>
+
+  </div>
+
+</body>
+</html>
